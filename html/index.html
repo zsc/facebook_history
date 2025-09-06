@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>Facebook/Meta 技术发展史</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item active" >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Facebook/Meta 技术发展史</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第一章：起源与早期架构 (2004-2007)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第二章：高速增长期 (2008-2011)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第三章：移动转型与平台化 (2012-2015)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第四章：AI驱动与全球规模 (2016-2020)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第五章：元宇宙愿景与AI革新 (2021-2024)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第六章：基础设施演进</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第七章：开发工具与语言演进</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第八章：数据与AI平台</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第九章：开源贡献与技术影响</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十章：技术文化与工程实践</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="facebookmeta">Facebook/Meta 技术发展史</h1>
+<blockquote>
+<p>从哈佛宿舍到元宇宙：一个社交帝国的技术演进之路</p>
+</blockquote>
+<div class="codehilite"><pre><span></span><code>    2004                    2012                    2021                    2024
+     |                       |                       |                       |
+     v                       v                       v                       v
+ TheFacebook            IPO/10亿用户              Meta转型                AI时代
+     |                       |                       |                       |
+ [PHP/MySQL]  ──────&gt;  [HHVM/Hack]  ──────&gt;  [React/GraphQL]  ──────&gt;  [PyTorch/LLaMA]
+     |                       |                       |                       |
+  单服务器               数据中心集群              全球化基础设施            元宇宙+AI平台
+</code></pre></div>
+
+<h2 id="_1">目录</h2>
+<h3 id="_2">第一部分：编年史</h3>
+<h4 id="2004-2007"><a href="chapter1.html">第一章：起源与早期架构 (2004-2007)</a></h4>
+<ul>
+<li>TheFacebook的诞生：LAMP架构的选择</li>
+<li>从哈佛到常春藤：第一次扩展挑战</li>
+<li>开放注册：百万用户的技术转折点</li>
+<li>关键人物：Mark Zuckerberg, Dustin Moskovitz, Adam D'Angelo</li>
+</ul>
+<h4 id="2008-2011"><a href="chapter2.html">第二章：高速增长期 (2008-2011)</a></h4>
+<ul>
+<li>Memcached与缓存层革命</li>
+<li>Cassandra的诞生：NoSQL先驱</li>
+<li>HipHop for PHP：性能优化的极致追求</li>
+<li>Open Compute Project：硬件开源革命</li>
+<li>关键人物：Jeff Rothschild, Mike Schroepfer, Aditya Agarwal</li>
+</ul>
+<h4 id="2012-2015"><a href="chapter3.html">第三章：移动转型与平台化 (2012-2015)</a></h4>
+<ul>
+<li>"移动优先"战略的技术挑战</li>
+<li>React诞生：前端开发范式革命</li>
+<li>GraphQL：API设计的新思路</li>
+<li>HHVM与Hack语言：PHP的进化</li>
+<li>关键收购：Instagram, WhatsApp, Oculus</li>
+<li>关键人物：Tom Occhino, Lee Byron, Jordan Walke</li>
+</ul>
+<h4 id="ai-2016-2020"><a href="chapter4.html">第四章：AI驱动与全球规模 (2016-2020)</a></h4>
+<ul>
+<li>PyTorch崛起：深度学习框架之争</li>
+<li>Prophet与时间序列预测</li>
+<li>全球化基础设施：边缘计算与CDN</li>
+<li>隐私与安全：技术层面的应对</li>
+<li>关键人物：Yann LeCun, Jerome Pesenti, Soumith Chintala</li>
+</ul>
+<h4 id="ai-2021-2024"><a href="chapter5.html">第五章：元宇宙愿景与AI革新 (2021-2024)</a></h4>
+<ul>
+<li>Meta转型：从社交网络到元宇宙平台</li>
+<li>Reality Labs：VR/AR技术栈</li>
+<li>LLaMA与大语言模型开源</li>
+<li>Threads与去中心化社交</li>
+<li>效率年：技术栈优化与裁员</li>
+<li>关键人物：Andrew Bosworth, Mark Rabkin</li>
+</ul>
+<h3 id="_3">第二部分：专题深度分析</h3>
+<h4 id="_4"><a href="chapter6.html">第六章：基础设施演进</a></h4>
+<ul>
+<li>数据中心架构演变</li>
+<li>存储系统：从MySQL到TAO</li>
+<li>网络优化：Edge Fabric与Express Backbone</li>
+<li>容器化与微服务转型</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>┌─────────────────────────────────────────────────────┐
+│                   Facebook 基础设施                  │
+├─────────────────────────────────────────────────────┤
+│                                                     │
+│  ┌─────────┐  ┌─────────┐  ┌─────────┐           │
+│  │   Web   │  │   API   │  │  Mobile │           │
+│  │  Tier   │  │ Gateway │  │   API   │           │
+│  └────┬────┘  └────┬────┘  └────┬────┘           │
+│       │            │            │                  │
+│       └────────────┼────────────┘                  │
+│                    │                               │
+│          ┌─────────▼─────────┐                    │
+│          │    Load Balancer  │                    │
+│          └─────────┬─────────┘                    │
+│                    │                               │
+│     ┌──────────────┼──────────────┐               │
+│     │              │              │               │
+│ ┌───▼───┐    ┌────▼────┐    ┌───▼───┐           │
+│ │ HHVM  │    │  HHVM   │    │ HHVM  │           │
+│ │  +    │    │   +     │    │  +    │           │
+│ │ Hack  │    │  Hack   │    │ Hack  │           │
+│ └───┬───┘    └────┬────┘    └───┬───┘           │
+│     │             │              │                │
+│     └─────────────┼──────────────┘                │
+│                   │                               │
+│          ┌────────▼────────┐                     │
+│          │   Memcached     │                     │
+│          │   Cache Layer   │                     │
+│          └────────┬────────┘                     │
+│                   │                               │
+│          ┌────────▼────────┐                     │
+│          │      TAO        │                     │
+│          │  (Graph Store)  │                     │
+│          └────────┬────────┘                     │
+│                   │                               │
+│     ┌─────────────┼─────────────┐                │
+│     │             │             │                │
+│ ┌───▼───┐   ┌────▼────┐   ┌───▼───┐            │
+│ │MySQL  │   │Cassandra│   │  Hive  │            │
+│ │Cluster│   │ Cluster │   │(Hadoop)│            │
+│ └───────┘   └─────────┘   └────────┘            │
+│                                                   │
+└─────────────────────────────────────────────────┘
+</code></pre></div>
+
+<h4 id="_5"><a href="chapter7.html">第七章：开发工具与语言演进</a></h4>
+<ul>
+<li>从PHP到Hack：类型系统的进化</li>
+<li>React生态系统：Flux, Relay, React Native</li>
+<li>开发工具链：Buck, Watchman, Flow</li>
+<li>代码质量：Phabricator与代码审查文化</li>
+</ul>
+<h4 id="ai"><a href="chapter8.html">第八章：数据与AI平台</a></h4>
+<ul>
+<li>数据处理：Presto, Spark, Dataswarm</li>
+<li>机器学习基础设施：FBLearner Flow</li>
+<li>PyTorch生态系统</li>
+<li>推荐系统架构演进</li>
+</ul>
+<h4 id="_6"><a href="chapter9.html">第九章：开源贡献与技术影响</a></h4>
+<ul>
+<li>主要开源项目年表</li>
+<li>对业界的技术影响</li>
+<li>标准制定与技术推广</li>
+<li>开源策略演变</li>
+</ul>
+<p>| 年份 | 项目 | 类型 | 影响力 |</p>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>项目</th>
+<th>类型</th>
+<th>影响力</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2008</td>
+<td>Cassandra</td>
+<td>NoSQL数据库</td>
+<td>启发了整个NoSQL运动</td>
+</tr>
+<tr>
+<td>2009</td>
+<td>Thrift</td>
+<td>RPC框架</td>
+<td>跨语言服务通信标准</td>
+</tr>
+<tr>
+<td>2010</td>
+<td>HipHop</td>
+<td>PHP编译器</td>
+<td>PHP性能优化先驱</td>
+</tr>
+<tr>
+<td>2011</td>
+<td>Open Compute</td>
+<td>硬件设计</td>
+<td>数据中心硬件开源化</td>
+</tr>
+<tr>
+<td>2013</td>
+<td>React</td>
+<td>前端框架</td>
+<td>改变前端开发范式</td>
+</tr>
+<tr>
+<td>2013</td>
+<td>Presto</td>
+<td>SQL引擎</td>
+<td>大数据交互式查询</td>
+</tr>
+<tr>
+<td>2014</td>
+<td>HHVM/Hack</td>
+<td>语言/运行时</td>
+<td>PHP生态革新</td>
+</tr>
+<tr>
+<td>2015</td>
+<td>GraphQL</td>
+<td>查询语言</td>
+<td>API设计新标准</td>
+</tr>
+<tr>
+<td>2016</td>
+<td>PyTorch</td>
+<td>深度学习框架</td>
+<td>研究界主流框架</td>
+</tr>
+<tr>
+<td>2017</td>
+<td>Prophet</td>
+<td>时序预测</td>
+<td>业务预测标准工具</td>
+</tr>
+<tr>
+<td>2019</td>
+<td>Hydra</td>
+<td>配置框架</td>
+<td>简化ML实验管理</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>LLaMA</td>
+<td>大语言模型</td>
+<td>开源LLM革命</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_7"><a href="chapter10.html">第十章：技术文化与工程实践</a></h4>
+<ul>
+<li>"Move Fast and Break Things"的演变</li>
+<li>工程文化：Bootcamp与技术培训</li>
+<li>技术债务管理与重构策略</li>
+<li>事故响应与可靠性工程</li>
+</ul>
+<h2 id="_8">技术里程碑时间线</h2>
+<div class="codehilite"><pre><span></span><code><span class="mf">2004</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">TheFacebook上线</span><span class="w"> </span><span class="p">(</span><span class="n">PHP</span><span class="o">/</span><span class="n">MySQL</span><span class="p">)</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2005</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">扩展到高中</span><span class="err">，</span><span class="n">照片功能上线</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2006</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">向所有人开放</span><span class="err">，</span><span class="kr">New</span><span class="n">s</span><span class="w"> </span><span class="n">Feed发布</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2007</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">Facebook</span><span class="w"> </span><span class="n">Platform发布</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2008</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">国际化扩展</span><span class="err">，</span><span class="n">Cassandra开发</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2009</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">实时更新</span><span class="err">，</span><span class="n">HipHop编译器</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2010</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="mf">5</span><span class="n">亿用户</span><span class="err">，</span><span class="kr">Open</span><span class="w"> </span><span class="n">Compute</span><span class="w"> </span><span class="n">Project</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2011</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">Timeline发布</span><span class="err">，</span><span class="n">Messenger独立</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2012</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">IPO</span><span class="err">，</span><span class="mf">10</span><span class="n">亿用户</span><span class="err">，</span><span class="n">收购Instagram</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2013</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">React开源</span><span class="err">，</span><span class="n">Graph</span><span class="w"> </span><span class="n">Search</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2014</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">HHVM</span><span class="o">/</span><span class="n">Hack发布</span><span class="err">，</span><span class="n">收购WhatsApp和Oculus</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2015</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">GraphQL开源</span><span class="err">，</span><span class="n">React</span><span class="w"> </span><span class="n">Native发布</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2016</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">PyTorch发布</span><span class="err">，</span><span class="n">Live</span><span class="w"> </span><span class="n">Video</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2017</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="mf">20</span><span class="n">亿用户</span><span class="err">，</span><span class="n">Prophet开源</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2018</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">数据泄露事件</span><span class="err">，</span><span class="n">GDPR合规</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2019</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">Libra</span><span class="o">/</span><span class="n">Diem宣布</span><span class="err">，</span><span class="n">F8聚焦隐私</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2020</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">COVID期间使用量激增</span><span class="err">，</span><span class="n">Shops发布</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2021</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">更名为Meta</span><span class="err">，</span><span class="n">元宇宙战略</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2022</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">效率年</span><span class="err">，</span><span class="n">大规模裁员</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2023</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">LLaMA开源</span><span class="err">，</span><span class="n">Threads发布</span>
+<span class="w">     </span><span class="err">│</span>
+<span class="mf">2024</span><span class="w"> </span><span class="err">├─</span><span class="w"> </span><span class="n">Meta</span><span class="w"> </span><span class="n">AI整合</span><span class="err">，</span><span class="n">开源AI战略</span>
+</code></pre></div>
+
+<h2 id="_9">技术栈演进对比</h2>
+<p>| 时期 | 前端 | 后端 | 数据库 | 缓存 | 部署 |</p>
+<table>
+<thead>
+<tr>
+<th>时期</th>
+<th>前端</th>
+<th>后端</th>
+<th>数据库</th>
+<th>缓存</th>
+<th>部署</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2004-2007</td>
+<td>HTML/CSS/JS</td>
+<td>PHP</td>
+<td>MySQL</td>
+<td>-</td>
+<td>单服务器</td>
+</tr>
+<tr>
+<td>2008-2011</td>
+<td>FBML/FBJS</td>
+<td>PHP + C++</td>
+<td>MySQL + Cassandra</td>
+<td>Memcached</td>
+<td>多数据中心</td>
+</tr>
+<tr>
+<td>2012-2015</td>
+<td>React</td>
+<td>HHVM/Hack</td>
+<td>MySQL + TAO</td>
+<td>Memcached + McDipper</td>
+<td>容器化开始</td>
+</tr>
+<tr>
+<td>2016-2020</td>
+<td>React/RN</td>
+<td>Hack + Python/Go</td>
+<td>TAO + Cassandra</td>
+<td>Memcached + Look-Aside</td>
+<td>Kubernetes</td>
+</tr>
+<tr>
+<td>2021-2024</td>
+<td>React 18+</td>
+<td>Hack + Rust/Go</td>
+<td>TAO + 分布式存储</td>
+<td>多层缓存</td>
+<td>边缘计算</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_10">关键技术决策分析</h2>
+<ol>
+<li><strong>选择PHP (2004)</strong>: 快速开发 vs 性能挑战</li>
+<li><strong>自研Cassandra (2008)</strong>: NoSQL先驱的必然选择</li>
+<li><strong>开发HipHop/HHVM (2010)</strong>: 性能与生态的平衡</li>
+<li><strong>创造React (2013)</strong>: 声明式UI的革命</li>
+<li><strong>发明GraphQL (2015)</strong>: 解决REST的根本问题</li>
+<li><strong>押注PyTorch (2016)</strong>: 研究友好型框架的胜利</li>
+<li><strong>开源LLaMA (2023)</strong>: AI民主化的关键一步</li>
+</ol>
+<h2 id="_11">延伸阅读</h2>
+<ul>
+<li><a href="https://engineering.fb.com/">Facebook工程博客</a></li>
+<li><a href="https://research.facebook.com/publications/">Meta研究论文</a></li>
+<li><a href="https://opensource.fb.com/">开源项目集合</a></li>
+<li>《The Facebook Effect》- David Kirkpatrick</li>
+<li>《Chaos Monkeys》- Antonio García Martínez</li>
+<li>《Move Fast and Break Things》- Jonathan Taplin</li>
+</ul>
+<hr />
+<p><em>本文档持续更新中，记录Facebook/Meta的技术演进历程，为工程师提供深度技术洞察。</em></p>
+<p><em>最后更新：2024年</em></p>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter1.html" class="nav-link next">第一章：起源与早期架构 (2004-2007) →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

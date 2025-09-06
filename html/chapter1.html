@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>第一章：起源与早期架构 (2004-2007)</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Facebook/Meta 技术发展史</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第一章：起源与早期架构 (2004-2007)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第二章：高速增长期 (2008-2011)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第三章：移动转型与平台化 (2012-2015)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第四章：AI驱动与全球规模 (2016-2020)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第五章：元宇宙愿景与AI革新 (2021-2024)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第六章：基础设施演进</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第七章：开发工具与语言演进</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第八章：数据与AI平台</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第九章：开源贡献与技术影响</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第十章：技术文化与工程实践</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="2004-2007">第一章：起源与早期架构 (2004-2007)</h1>
+<blockquote>
+<p>"The idea was to take the entire social experience of college and put it online." - Mark Zuckerberg</p>
+</blockquote>
+<h2 id="_1">章节概览</h2>
+<p>本章深入探讨Facebook从哈佛宿舍项目到全球社交平台的技术演进历程。我们将剖析早期的技术决策如何奠定了后续十余年的发展基础，以及那些看似简单的选择如何深刻影响了整个互联网技术栈的演进。</p>
+<div class="codehilite"><pre><span></span><code><span class="n">Timeline</span><span class="o">:</span><span class="w"> </span><span class="mi">2004</span><span class="o">-</span><span class="mi">2007</span>
+<span class="err">┌─────────────────────────────────────────────────────────┐</span>
+<span class="err">│</span><span class="w">  </span><span class="mf">2004.02</span><span class="w">    </span><span class="mf">2004.09</span><span class="w">    </span><span class="mf">2005.09</span><span class="w">    </span><span class="mf">2006.09</span><span class="w">    </span><span class="mf">2007.05</span><span class="w">   </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">│</span><span class="w">          </span><span class="err">│</span><span class="w">          </span><span class="err">│</span><span class="w">          </span><span class="err">│</span><span class="w">          </span><span class="err">│</span><span class="w">        </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">▼</span><span class="w">          </span><span class="err">▼</span><span class="w">          </span><span class="err">▼</span><span class="w">          </span><span class="err">▼</span><span class="w">          </span><span class="err">▼</span><span class="w">        </span><span class="err">│</span>
+<span class="err">│</span><span class="w"> </span><span class="n">TheFacebook</span><span class="w">  </span><span class="err">扩展到</span><span class="w">    </span><span class="err">高中生</span><span class="w">     </span><span class="err">全面开放</span><span class="w">   </span><span class="n">Platform</span><span class="w">   </span><span class="err">│</span>
+<span class="err">│</span><span class="w">   </span><span class="err">诞生</span><span class="w">      </span><span class="err">常春藤</span><span class="w">     </span><span class="err">加入</span><span class="w">                  </span><span class="n">API发布</span><span class="w">    </span><span class="err">│</span>
+<span class="err">│</span><span class="w">                                                         </span><span class="err">│</span>
+<span class="err">│</span><span class="w">  </span><span class="err">用户数量增长曲线</span><span class="w">                                        </span><span class="err">│</span>
+<span class="err">│</span><span class="w">  </span><span class="mi">10</span><span class="n">M</span><span class="w"> </span><span class="err">┤</span><span class="w">                                    </span><span class="err">╱─────</span><span class="w">        </span><span class="err">│</span>
+<span class="err">│</span><span class="w">   </span><span class="mi">5</span><span class="n">M</span><span class="w"> </span><span class="err">┤</span><span class="w">                            </span><span class="err">╱───────</span><span class="w">              </span><span class="err">│</span>
+<span class="err">│</span><span class="w">   </span><span class="mi">1</span><span class="n">M</span><span class="w"> </span><span class="err">┤</span><span class="w">                    </span><span class="err">╱───────</span><span class="w">                      </span><span class="err">│</span>
+<span class="err">│</span><span class="w"> </span><span class="mi">100</span><span class="n">K</span><span class="w"> </span><span class="err">┤</span><span class="w">            </span><span class="err">╱───────</span><span class="w">                              </span><span class="err">│</span>
+<span class="err">│</span><span class="w">  </span><span class="mi">10</span><span class="n">K</span><span class="w"> </span><span class="err">┤</span><span class="w">    </span><span class="err">╱───────</span><span class="w">                                      </span><span class="err">│</span>
+<span class="err">│</span><span class="w">   </span><span class="mi">1</span><span class="n">K</span><span class="w"> </span><span class="err">┤────</span><span class="w">                                              </span><span class="err">│</span>
+<span class="err">└─────────────────────────────────────────────────────────┘</span>
+</code></pre></div>
+
+<h2 id="1-thefacebooklamp">1. TheFacebook的诞生：LAMP架构的选择</h2>
+<h3 id="11">1.1 技术背景与初始决策</h3>
+<p>2004年2月4日，19岁的Mark Zuckerberg在哈佛大学Kirkland House宿舍H33房间启动了TheFacebook。这个决定将改变世界的项目，最初只是一个简单的LAMP（Linux, Apache, MySQL, PHP）应用。</p>
+<h4 id="php">为什么选择PHP？</h4>
+<div class="codehilite"><pre><span></span><code>技术栈对比 (2004年主流选择)
+┌────────────┬──────────────┬─────────────┬──────────────┐
+│   语言     │   学习曲线   │  开发速度   │   性能       │
+├────────────┼──────────────┼─────────────┼──────────────┤
+│ PHP        │     低       │    快       │    中        │
+│ Java/J2EE  │     高       │    慢       │    高        │
+│ ASP.NET    │     中       │    中       │    高        │
+│ Perl/CGI   │     中       │    中       │    低        │
+│ Python     │     低       │    快       │    中        │
+└────────────┴──────────────┴─────────────┴──────────────┘
+</code></pre></div>
+
+<p>Zuckerberg选择PHP的关键原因：</p>
+<ul>
+<li><strong>即时反馈循环</strong>：无需编译，修改后立即生效</li>
+<li><strong>低门槛</strong>：作为自学编程的大学生，PHP易于掌握</li>
+<li><strong>丰富的Web功能</strong>：内置大量Web开发所需函数</li>
+<li><strong>托管便利</strong>：几乎所有廉价主机都支持PHP</li>
+</ul>
+<h3 id="12">1.2 初始架构设计</h3>
+<div class="codehilite"><pre><span></span><code><span class="n">TheFacebook</span><span class="w"> </span><span class="err">初始架构</span><span class="w"> </span><span class="p">(</span><span class="mf">2004.02</span><span class="p">)</span>
+<span class="err">┌──────────────────────────────────────┐</span>
+<span class="err">│</span><span class="w">         </span><span class="err">用户浏览器</span><span class="w">                    </span><span class="err">│</span>
+<span class="err">└────────────┬─────────────────────────┘</span>
+<span class="w">             </span><span class="err">│</span><span class="w"> </span><span class="n">HTTP</span>
+<span class="w">             </span><span class="err">▼</span>
+<span class="err">┌──────────────────────────────────────┐</span>
+<span class="err">│</span><span class="w">      </span><span class="n">Apache</span><span class="w"> </span><span class="n">Web</span><span class="w"> </span><span class="n">Server</span><span class="w">               </span><span class="err">│</span>
+<span class="err">│</span><span class="w">         </span><span class="p">(</span><span class="err">单台服务器</span><span class="p">)</span><span class="w">                  </span><span class="err">│</span>
+<span class="err">├──────────────────────────────────────┤</span>
+<span class="err">│</span><span class="w">         </span><span class="n">PHP</span><span class="w"> </span><span class="mf">4.3</span><span class="w">                      </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">┌─────────────────────┐</span><span class="w">          </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">│</span><span class="w">  </span><span class="n">index</span><span class="p">.</span><span class="n">php</span><span class="w">          </span><span class="err">│</span><span class="w">          </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">│</span><span class="w">  </span><span class="n">profile</span><span class="p">.</span><span class="n">php</span><span class="w">        </span><span class="err">│</span><span class="w">          </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">│</span><span class="w">  </span><span class="n">search</span><span class="p">.</span><span class="n">php</span><span class="w">         </span><span class="err">│</span><span class="w">          </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">│</span><span class="w">  </span><span class="n">register</span><span class="p">.</span><span class="n">php</span><span class="w">       </span><span class="err">│</span><span class="w">          </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">└─────────────────────┘</span><span class="w">          </span><span class="err">│</span>
+<span class="err">├──────────────────────────────────────┤</span>
+<span class="err">│</span><span class="w">         </span><span class="n">MySQL</span><span class="w"> </span><span class="mf">4.0</span><span class="w">                    </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">┌─────────────────────┐</span><span class="w">          </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">│</span><span class="w"> </span><span class="err">表结构：</span><span class="w">            </span><span class="err">│</span><span class="w">          </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">│</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">users</span><span class="w">             </span><span class="err">│</span><span class="w">          </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">│</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">profiles</span><span class="w">          </span><span class="err">│</span><span class="w">          </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">│</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">friends</span><span class="w">           </span><span class="err">│</span><span class="w">          </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">│</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">messages</span><span class="w">          </span><span class="err">│</span><span class="w">          </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="err">└─────────────────────┘</span><span class="w">          </span><span class="err">│</span>
+<span class="err">└──────────────────────────────────────┘</span>
+</code></pre></div>
+
+<h3 id="13">1.3 核心功能实现</h3>
+<p>早期TheFacebook的核心功能极其简洁：</p>
+<p>| 功能 | 技术实现 | 代码行数 |</p>
+<table>
+<thead>
+<tr>
+<th>功能</th>
+<th>技术实现</th>
+<th>代码行数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>用户注册</td>
+<td>PHP表单 + MySQL INSERT</td>
+<td>~200行</td>
+</tr>
+<tr>
+<td>个人主页</td>
+<td>PHP模板 + MySQL查询</td>
+<td>~300行</td>
+</tr>
+<tr>
+<td>好友关系</td>
+<td>双向确认的数据库关联</td>
+<td>~150行</td>
+</tr>
+<tr>
+<td>照片上传</td>
+<td>PHP文件处理 + 文件系统存储</td>
+<td>~100行</td>
+</tr>
+<tr>
+<td>The Wall</td>
+<td>简单的留言板实现</td>
+<td>~200行</td>
+</tr>
+</tbody>
+</table>
+<h3 id="14">1.4 早期的技术债务</h3>
+<p>即使在最初阶段，一些技术决策已经埋下了未来的隐患：</p>
+<ol>
+<li><strong>直接SQL拼接</strong>：存在SQL注入风险</li>
+<li><strong>明文密码存储</strong>：早期版本未进行密码哈希</li>
+<li><strong>单点故障</strong>：所有服务运行在一台服务器上</li>
+<li><strong>文件系统存储照片</strong>：缺乏CDN和分布式存储</li>
+</ol>
+<h2 id="2">2. 从哈佛到常春藤：第一次扩展挑战</h2>
+<h3 id="21">2.1 扩展时间线</h3>
+<div class="codehilite"><pre><span></span><code><span class="mf">2004</span><span class="n">年扩展路径</span>
+<span class="err">├─</span><span class="w"> </span><span class="mf">2</span><span class="n">月4日</span><span class="err">：</span><span class="n">哈佛大学</span><span class="w"> </span><span class="p">(</span><span class="n">仅限harvard</span><span class="mf">.</span><span class="n">edu邮箱</span><span class="p">)</span>
+<span class="err">├─</span><span class="w"> </span><span class="mf">3</span><span class="n">月初</span><span class="err">：</span><span class="n">斯坦福</span><span class="err">、</span><span class="n">哥伦比亚</span><span class="err">、</span><span class="n">耶鲁</span>
+<span class="err">├─</span><span class="w"> </span><span class="mf">4</span><span class="n">月</span><span class="err">：</span><span class="n">常春藤联盟全部覆盖</span>
+<span class="err">├─</span><span class="w"> </span><span class="mf">6</span><span class="n">月</span><span class="err">：</span><span class="mf">34</span><span class="n">所大学</span>
+<span class="err">└─</span><span class="w"> </span><span class="mf">12</span><span class="n">月</span><span class="err">：</span><span class="n">超过100万活跃用户</span>
+</code></pre></div>
+
+<h3 id="22">2.2 第一次架构升级</h3>
+<p>随着用户量从几千增长到数十万，单服务器架构开始崩溃。团队进行了第一次重大架构调整：</p>
+<div class="codehilite"><pre><span></span><code>升级后的架构 (2004年中)
+┌─────────────────────────────────────────┐
+│            负载均衡器                    │
+│         (DNS Round Robin)               │
+└──────┬──────────────────┬───────────────┘
+       │                  │
+       ▼                  ▼
+┌──────────────┐  ┌──────────────┐
+│  Web Server 1│  │  Web Server 2│
+│   (Apache)   │  │   (Apache)   │
+│     PHP      │  │     PHP      │
+└──────┬───────┘  └──────┬───────┘
+       │                  │
+       └──────┬───────────┘
+              ▼
+    ┌──────────────────┐
+    │   MySQL Master   │
+    │   (单点写入)     │
+    └────────┬─────────┘
+             │
+      ┌──────┴──────┐
+      ▼             ▼
+┌──────────┐  ┌──────────┐
+│  MySQL   │  │  MySQL   │
+│  Slave 1 │  │  Slave 2 │
+│ (只读)   │  │  (只读)  │
+└──────────┘  └──────────┘
+</code></pre></div>
+
+<h3 id="23">2.3 关键技术改进</h3>
+<p>| 问题 | 解决方案 | 效果 |</p>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>解决方案</th>
+<th>效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据库连接瓶颈</td>
+<td>连接池实现</td>
+<td>减少50%连接开销</td>
+</tr>
+<tr>
+<td>会话管理</td>
+<td>基于Cookie的会话</td>
+<td>支持多服务器部署</td>
+</tr>
+<tr>
+<td>静态资源</td>
+<td>独立的图片服务器</td>
+<td>减轻主服务器压力</td>
+</tr>
+<tr>
+<td>查询优化</td>
+<td>添加索引，查询缓存</td>
+<td>查询速度提升10倍</td>
+</tr>
+</tbody>
+</table>
+<h3 id="24">2.4 技术团队扩张</h3>
+<p>2004年夏天，Zuckerberg搬到加州Palo Alto，团队开始扩张：</p>
+<ul>
+<li><strong>Dustin Moskovitz</strong>：联合创始人，负责技术架构</li>
+<li><strong>Andrew McCollum</strong>：图形设计与前端开发</li>
+<li><strong>Chris Hughes</strong>：产品与用户体验</li>
+<li><strong>Adam D'Angelo</strong>（后期加入）：首席技术官，算法优化</li>
+</ul>
+<h2 id="3">3. 开放注册：百万用户的技术转折点</h2>
+<h3 id="31">3.1 增长曲线的陡峭化</h3>
+<div class="codehilite"><pre><span></span><code>用户增长对比
+月份        封闭注册期    开放注册后
+2005.09    500万         -
+2006.09    -            1200万
+增长率     200%/年      1400%/年
+</code></pre></div>
+
+<h3 id="32">3.2 技术栈的全面升级</h3>
+<p>面对指数级增长，Facebook进行了全面的技术改造：</p>
+<h4 id="321-php">3.2.1 PHP优化</h4>
+<div class="codehilite"><pre><span></span><code><span class="x">// 早期代码示例（低效）</span>
+<span class="x">$friends = mysql\_query(&quot;SELECT \* FROM friends WHERE user\_id = $user_id&quot;);</span>
+<span class="x">while($friend = mysql\_fetch\_array($friends)) {</span>
+<span class="x">    $friend\_info = mysql\_query(&quot;SELECT \* FROM users WHERE id = &quot; . $friend[&#39;friend_id&#39;]);</span>
+<span class="x">    // N+1查询问题</span>
+<span class="x">}</span>
+
+<span class="x">// 优化后（批量查询）</span>
+<span class="x">$friends = mysql_query(&quot;</span>
+<span class="x">    SELECT u.* FROM users u </span>
+<span class="x">    JOIN friends f ON u.id = f.friend_id </span>
+<span class="x">    WHERE f.user_id = $user_id</span>
+<span class="x">&quot;);</span>
+</code></pre></div>
+
+<h4 id="322">3.2.2 缓存层的引入</h4>
+<p>2005年，Facebook开始使用Memcached：</p>
+<div class="codehilite"><pre><span></span><code>缓存架构
+┌────────────────────────────────┐
+│         应用层                  │
+└────────────┬───────────────────┘
+             │
+     ┌───────▼───────┐
+     │   缓存判断    │
+     │  key exists?  │
+     └───┬───────┬───┘
+         │ Yes   │ No
+         │       │
+    ┌────▼──┐ ┌─▼──────────┐
+    │返回   │ │查询数据库   │
+    │缓存   │ │            │
+    └───────┘ └─────┬───────┘
+                    │
+              ┌─────▼───────┐
+              │写入Memcached │
+              └─────────────┘
+</code></pre></div>
+
+<p>缓存策略效果：</p>
+<ul>
+<li>数据库查询减少80%</li>
+<li>页面加载时间降低60%</li>
+<li>服务器成本节省40%</li>
+</ul>
+<h3 id="33-news-feed">3.3 News Feed的诞生与挑战</h3>
+<p>2006年9月5日，Facebook推出了革命性的News Feed功能，这带来了巨大的技术挑战：</p>
+<div class="codehilite"><pre><span></span><code><span class="n">News</span><span class="w"> </span><span class="n">Feed</span><span class="w"> </span><span class="err">生成算法（简化版）</span>
+<span class="err">┌──────────────────────────────────────┐</span>
+<span class="err">│</span><span class="w"> </span><span class="mf">1.</span><span class="w"> </span><span class="err">获取用户好友列表</span><span class="w">                  </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="n">friends</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">getFriends</span><span class="p">(</span><span class="n">user_id</span><span class="p">)</span><span class="w">     </span><span class="err">│</span>
+<span class="err">├──────────────────────────────────────┤</span>
+<span class="err">│</span><span class="w"> </span><span class="mf">2.</span><span class="w"> </span><span class="err">获取好友最近动态</span><span class="w">                  </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="n">friend</span><span class="w"> </span><span class="n">in</span><span class="w"> </span><span class="nl">friends:</span><span class="w">            </span><span class="err">│</span>
+<span class="err">│</span><span class="w">      </span><span class="n">actions</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">getActions</span><span class="p">(</span><span class="n">friend</span><span class="p">)</span><span class="w">    </span><span class="err">│</span>
+<span class="err">├──────────────────────────────────────┤</span>
+<span class="err">│</span><span class="w"> </span><span class="mf">3.</span><span class="w"> </span><span class="err">聚合和排序</span><span class="w">                        </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="n">feed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">aggregate</span><span class="p">(</span><span class="n">all_actions</span><span class="p">)</span><span class="w">     </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="n">feed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">rankByTime</span><span class="p">(</span><span class="n">feed</span><span class="p">)</span><span class="w">           </span><span class="err">│</span>
+<span class="err">├──────────────────────────────────────┤</span>
+<span class="err">│</span><span class="w"> </span><span class="mf">4.</span><span class="w"> </span><span class="err">应用隐私过滤</span><span class="w">                      </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="n">feed</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">applyPrivacy</span><span class="p">(</span><span class="n">feed</span><span class="p">)</span><span class="w">         </span><span class="err">│</span>
+<span class="err">├──────────────────────────────────────┤</span>
+<span class="err">│</span><span class="w"> </span><span class="mf">5.</span><span class="w"> </span><span class="err">缓存结果</span><span class="w">                          </span><span class="err">│</span>
+<span class="err">│</span><span class="w">    </span><span class="n">cache</span><span class="p">.</span><span class="n">set</span><span class="p">(</span><span class="s">&quot;feed_&quot;</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">user_id</span><span class="p">,</span><span class="w"> </span><span class="n">feed</span><span class="p">)</span><span class="err">│</span>
+<span class="err">└──────────────────────────────────────┘</span>
+</code></pre></div>
+
+<p>News Feed的技术影响：</p>
+<ul>
+<li>数据库读取量增加100倍</li>
+<li>需要实时聚合计算</li>
+<li>引入了边缘计算概念</li>
+<li>促进了后续分布式系统的发展</li>
+</ul>
+<h3 id="34">3.4 基础设施的规模化</h3>
+<p>到2007年，Facebook的基础设施已经具备了现代互联网公司的雏形：</p>
+<p>| 组件 | 2004年 | 2007年 | 增长倍数 |</p>
+<table>
+<thead>
+<tr>
+<th>组件</th>
+<th>2004年</th>
+<th>2007年</th>
+<th>增长倍数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>服务器数量</td>
+<td>1</td>
+<td>1000+</td>
+<td>1000x</td>
+</tr>
+<tr>
+<td>日活跃用户</td>
+<td>1000</td>
+<td>2000万</td>
+<td>20000x</td>
+</tr>
+<tr>
+<td>照片存储</td>
+<td>10GB</td>
+<td>1PB</td>
+<td>100000x</td>
+</tr>
+<tr>
+<td>代码行数</td>
+<td>1万</td>
+<td>100万+</td>
+<td>100x</td>
+</tr>
+<tr>
+<td>工程师数量</td>
+<td>1</td>
+<td>100+</td>
+<td>100x</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4">4. 关键人物与他们的贡献</h2>
+<h3 id="41-mark-zuckerberg-">4.1 Mark Zuckerberg - 产品愿景与技术决策</h3>
+<p>作为创始人和早期的主要程序员，Zuckerberg的技术决策深刻影响了Facebook的发展：</p>
+<p><strong>关键贡献：</strong></p>
+<ul>
+<li>坚持"快速迭代"的开发理念</li>
+<li>推动开放API战略（2007年F8平台）</li>
+<li>强调数据驱动的决策文化</li>
+</ul>
+<p><strong>技术理念：</strong></p>
+<blockquote>
+<p>"Done is better than perfect. Code wins arguments."</p>
+</blockquote>
+<h3 id="42-dustin-moskovitz-">4.2 Dustin Moskovitz - 工程文化奠基人</h3>
+<p>作为联合创始人和首位CTO，Moskovitz建立了Facebook的工程文化基础：</p>
+<p><strong>关键贡献：</strong></p>
+<ul>
+<li>建立代码审查流程</li>
+<li>推动自动化测试</li>
+<li>创建新员工技术培训体系（后来的Bootcamp前身）</li>
+</ul>
+<p><strong>架构决策：</strong></p>
+<ul>
+<li>主导了从单体应用到服务化的转型</li>
+<li>引入了版本控制和持续集成</li>
+</ul>
+<h3 id="43-adam-dangelo-">4.3 Adam D'Angelo - 算法与性能优化</h3>
+<p>2005年加入的Adam D'Angelo（后创立Quora）为Facebook带来了算法思维：</p>
+<p><strong>关键贡献：</strong></p>
+<ul>
+<li>优化好友推荐算法</li>
+<li>改进搜索功能的实现</li>
+<li>数据库查询优化</li>
+</ul>
+<p><strong>技术成就：</strong></p>
+<div class="codehilite"><pre><span></span><code>搜索性能优化结果：
+优化前：平均查询时间 2.3秒
+优化后：平均查询时间 0.15秒
+改进：15倍性能提升
+</code></pre></div>
+
+<h3 id="44">4.4 技术团队的早期文化</h3>
+<p>Facebook早期形成的工程文化特点：</p>
+<ol>
+<li><strong>黑客马拉松</strong>：定期举办，鼓励创新</li>
+<li><strong>开放办公</strong>：所有人包括Zuckerberg都在开放空间办公</li>
+<li><strong>快速部署</strong>：每天多次代码发布</li>
+<li><strong>数据驱动</strong>：A/B测试决定产品方向</li>
+</ol>
+<h2 id="5">5. 技术决策的长远影响</h2>
+<h3 id="51-php">5.1 选择PHP的得与失</h3>
+<p><strong>优势延续：</strong></p>
+<ul>
+<li>快速开发优势持续到移动时代</li>
+<li>培养了大量PHP人才</li>
+<li>促进了PHP生态系统发展（HHVM、Hack语言）</li>
+</ul>
+<p><strong>挑战应对：</strong></p>
+<ul>
+<li>性能问题→HipHop编译器（2010）</li>
+<li>类型系统缺失→Hack语言（2014）</li>
+<li>并发处理→异步框架开发</li>
+</ul>
+<h3 id="52">5.2 早期架构模式的影响</h3>
+<div class="codehilite"><pre><span></span><code>架构演进路径
+2004: 单体应用
+  ↓
+2005: 主从复制
+  ↓
+2006: 缓存层（Memcached）
+  ↓
+2007: 服务化开始
+  ↓
+未来: 微服务架构
+</code></pre></div>
+
+<p>这些早期决策奠定了Facebook后续技术发展的基础：</p>
+<ul>
+<li>水平扩展优于垂直扩展</li>
+<li>缓存优于计算</li>
+<li>异步优于同步</li>
+<li>最终一致性可接受</li>
+</ul>
+<h2 id="_2">本章总结</h2>
+<p>2004-2007年是Facebook从宿舍项目成长为技术驱动型公司的关键时期。这一阶段的技术决策和架构演进，不仅解决了当时的扩展性挑战，更为后续的爆发式增长奠定了基础。</p>
+<p><strong>关键启示：</strong></p>
+<ol>
+<li><strong>技术选型的权衡</strong>：PHP虽有局限，但"上市时间"更重要</li>
+<li><strong>架构演进的必然</strong>：没有一步到位的架构，演进是常态</li>
+<li><strong>人才的关键作用</strong>：正确的人在正确的时间做正确的事</li>
+<li><strong>文化的持久影响</strong>："Move Fast"文化从第一天就注入基因</li>
+</ol>
+<p>下一章，我们将探讨Facebook如何应对2008-2011年的超高速增长期，包括自研Cassandra数据库、HipHop编译器的开发，以及Open Compute Project的诞生。</p>
+<hr />
+<p><em>技术细节参考：Facebook工程博客早期文章、《The Facebook Effect》、早期员工访谈记录</em></p>
+            </article>
+            
+            <nav class="page-nav"><a href="index.html" class="nav-link prev">← Facebook/Meta 技术发展史</a><a href="chapter2.html" class="nav-link next">第二章：高速增长期 (2008-2011) →</a></nav>
+        </main>
+    </div>
+</body>
+</html>
